@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced To Do List</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="project style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1><i class="fa-solid fa-list-check"></i> To Do List</h1>
+
+        <form id="taskForm">
+
+            <div class="input-group">
+
+                <input type="text" id="taskInput" placeholder="Enter your task..." required>
+
+                <select id="priority">
+                    <option value="high">🔥 High</option>
+                    <option value="medium">⚡ Medium</option>
+                    <option value="low">🌱 Low</option>
+                </select>
+
+            </div>
+
+            <div class="input-group">
+
+                <input type="date" id="taskDate">
+
+                <input type="time" id="taskTime">
+
+                <select id="category">
+                    <option value="study">📚 Study</option>
+                    <option value="work">💼 Work</option>
+                    <option value="personal">🏠 Personal</option>
+                </select>
+
+            </div>
+
+            <button type="submit">
+                <i class="fa-solid fa-plus"></i> Add Task
+            </button>
+
+        </form>
+
+        <div class="stats">
+
+            <div class="card">
+                <h3 id="totalTasks">0</h3>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="card">
+                <h3 id="completedTasks">0</h3>
+                <p>Completed</p>
+            </div>
+
+            <div class="card">
+                <h3 id="pendingTasks">0</h3>
+                <p>Pending</p>
+            </div>
+
+        </div>
+
+        <div class="filters">
+
+            <button class="filter-btn active">All</button>
+            <button class="filter-btn">Completed</button>
+            <button class="filter-btn">Pending</button>
+
+        </div>
+
+        <ul id="taskList">
+        </ul>
+
+        <div class="empty-state">
+
+            <img src="https://cdn-icons-png.flaticon.com/512/4076/4076549.png"
+                alt="No Tasks" width="120">
+
+            <p>No tasks added yet!</p>
+
+        </div>
+
+    </div>
+
+    <script src="project script.js"></script>
+
+</body>
+
+</html>
